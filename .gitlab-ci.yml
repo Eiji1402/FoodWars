@@ -1,0 +1,9 @@
+foodwars-pages:
+  stage: deploy
+  image: alpine:3.22
+  script:
+    - mkdir -p public
+    - cp index.html public/index.html
+  pages: true
+  rules:
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
