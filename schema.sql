@@ -1,2 +1,0 @@
-CREATE TABLE IF NOT EXISTS foodwars (id INTEGER PRIMARY KEY CHECK(id=1),rev INTEGER NOT NULL,payload TEXT NOT NULL);
-INSERT OR IGNORE INTO foodwars(id,rev,payload) VALUES(1,0,'null');
